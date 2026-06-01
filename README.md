@@ -39,8 +39,8 @@ image_path = "coin.jpg"
 image = cv2.imread("C:\\Users\\admin\\Downloads\\CoinsA.png")
 
 imageRGB = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 
 plt.imshow(imageRGB)
 plt.title("Original Image")
@@ -49,8 +49,8 @@ plt.show()
 # Gray Image
 imageGray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 plt.imshow(imageGray, cmap='gray')
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 plt.title("Gray Image")
 plt.axis("off")
 plt.show()
@@ -58,8 +58,8 @@ plt.show()
 
 imageB, imageG, imageR = cv2.split(image)
 plt.figure(figsize=(15,5))
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 plt.subplot(131)
 plt.imshow(imageB, cmap='gray')
 plt.title("Blue Channel")
@@ -81,8 +81,8 @@ ret, imageThresh = cv2.threshold(
     255,
     cv2.THRESH_BINARY_INV
 )
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 plt.imshow(imageThresh, cmap='gray')
 plt.title("Threshold Image")
 plt.axis("off")
@@ -93,8 +93,8 @@ plt.show()
 
 
 )
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 
 plt.imshow(imageDilated1, cmap='gray')
 plt.title("Dilated Image 1")
@@ -105,8 +105,8 @@ plt.show()
 
 
 )
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 
 plt.imshow(imageDilated2, cmap='gray')
 plt.title("Dilated Image 2")
@@ -114,8 +114,8 @@ plt.axis("off")
 plt.show()
 
 # Kernel Erode
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 plt.imshow(imageEroded, cmap='gray')
 plt.title("Eroded Image")
 plt.axis("off")
@@ -137,8 +137,8 @@ Coins Detected: 9
 
 
 # Step 3: Split Image into R,G,B Channels
-print("SANTHOSH KUMAR A")
-print("212224230250")
+print("K S VINAY SUHIRTHAN")
+print("212224230305")
 
 plt.figure(figsize=(10,10))
 plt.imshow(detectedCoins)
